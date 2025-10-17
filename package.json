@@ -1,0 +1,58 @@
+{
+  "name": "@entespotify/express-token-verifier",
+  "version": "0.0.1",
+  "description": "Express middleware + utilities to validate JWTs (with JWKs caching)",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "type": "module",
+  "scripts": {
+    "build": "tsup",
+    "clean": "rimraf dist",
+    "prepare": "npm run clean && npm run build",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/entespotify/express-token-verifier.git"
+  },
+  "bugs": {
+    "url": "https://github.com/entespotify/express-token-verifier/issues"
+  },
+  "homepage": "https://github.com/entespotify/express-token-verifier#readme",
+  "keywords": [
+    "oauth2",
+    "jwt",
+    "jwk",
+    "express",
+    "middleware",
+    "jwks",
+    "token-verification"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "ankit"
+  },
+  "dependencies": {
+    "jose": "^4.14.4"
+  },
+  "peerDependencies": {
+    "express": ">=4.0.0"
+  },
+  "devDependencies": {
+    "tsup": "^6.6.0",
+    "typescript": "^5.5.0",
+    "rimraf": "^5.0.0",
+    "@types/express": "^4.17.21",
+    "@types/node": "^18.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
